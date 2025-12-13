@@ -2,8 +2,9 @@
 
 
 <img width="668" height="369" alt="image" src="https://github.com/user-attachments/assets/f00b97c8-5c97-42a6-a6f8-ce7c00391ef4" />
-A 2D Action Platformer game built with Unity 2022 LTS (or later) using C# scripting.
-Players control a character to run, jump, wall-slide, roll, attack enemies, collect coins, and interact with NPCs through dialogue while surviving continuous enemy spawns.
+
+A 2D Action Platformer game built with Unity 6000.0.37f1 LTS using C# scripting.
+Players control a character to run, jump, wall-slide, attack enemies, collect coins, and interact with NPCs through dialogue while surviving continuous enemy spawns.
 
 This project was developed as a complete, playable mini-game to demonstrate proficiency in Unity 2D gameplay programming, clean C# architecture, and real-time game logic implementation.
 
